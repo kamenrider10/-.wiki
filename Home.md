@@ -40,9 +40,23 @@ values('金城','kinjo@mail.com','kinjo'),
 **select**
 
 問1. user一覧を取得するselect文を実行してください。実行後、実行したクエリと実行結果をtimesに書いてください。
+select * from user;
 
 問2. userの中で、idが4以上のuserを全て取得するselect文を実行してください。実行後、実行したクエリと実行結果をtimesに書いてください。
+select * from users
+where id => 4;
 
 問3. where句では、文字列の部分一致でデータを取得することができます。LIKE句という書き方を使って、emailの中に「shiro」という文字が入るユーザーの一覧を取得するselect文を実行してください。実行後、実行したクエリと実行結果をtimesに書いてください。
+select * from users
+where email like '%shiro%';
 
+**update**
 
+問1. 大城さんのpasswordをoshiropassに変更するためのupdate文を実行してください。実行後、実行したクエリと実行結果をtimesに書いてください。
+update users set password = 'oshiropass'
+where email = 'oshiro@mail.com';
+
+**delete**
+問1. 島袋さんのレコードを削除するためのdelete文を実行してください。実行した後、実行したクエリと実行結果をtimesに書いてください。
+delete from users
+where name = '島袋';
